@@ -11,6 +11,9 @@
 if it's external link add the "https://"-->
 <a>: Tag, specifies a link</a>
 
+<!--HyperLink one of your .html files-->
+<a href="hyperlinked_html_file.html">Test</a>
+
 <!--Display an image-->
 <!--img tag does not need to close
 because it does not take any value Only
@@ -43,9 +46,7 @@ target="": Element (if set to _black then it opens a new tab)
 
  <!--What is the relative URL-->
  It's when we try to link a URL that is within the particular web page
-
- <title>: 
-
+ 
  <!--What is a Favicon-->
 A favicon is a small image, so it should be a simple image with high contrast.
 You can also create your own favicon on sites like https://www.favicon.cc.
@@ -59,5 +60,33 @@ The structure is:
         </table>
     </body>
 
+<!--Table tags-->
 <tr>: Tag, Table row. Add rows
 <td>: Tag. Add elements in the row
+
+
+<!--List tags-->
+<li>: Tag, list
+<dl>: Tag, Description list. Adds more description to the output. Goes together with the <dt> tag and the <dd> tag.
+<dt>: Tag, <dt> (Description term). Is the term
+<dd>: Tag, Provides the descirption and follows the <dt> term.
+
+<!--Block and inline Elements-->
+* What are the block elements?
+Block elements starts a new line. You can use <div>.
+
+* What are the inline elements?
+Inline elements is when we put a tag between tags
+e.g <p>This sentence has a <b>inline element</b></p>
+
+<!--Iframes-->
+Is used to show a webpage inside an webpage.
+We can use the <iframe> tag and use some attributes
+
+
+<!--Symbols-->
+To add a symbol the format is this:
+&symbol; --> Use the "&", then the "symbol", and the semicolon (;)
+
+<!--Form-->
+Create buttons that can be clicked or write inside a frameword
