@@ -1,0 +1,21 @@
+/* Background color of html file */
+html, body {
+    background-color: lightblue;
+
+}
+
+/* Style only an element */
+h3.Heading {
+    color: rgb(0, 20, 202);
+}
+
+/* Universal selector*/
+* {
+    color: blueviolet;
+}
+
+/* Group selector */
+
+h1, p {
+    color: blue;
+}
