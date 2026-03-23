@@ -1,9 +1,9 @@
-/* Background color of html file */
+/* Background color of html file
 html, body {
     background-color: lightblue;
 
 }
-
+ */
 /* Style only an element */
 h3.Heading {
     color: rgb(0, 20, 202);
@@ -14,8 +14,37 @@ h3.Heading {
     color: blueviolet;
 }
 
-/* Group selector */
+/* Group selector - Those groups of selectors 
+will be affecter regarding the declaration in the 
+square bruckets */
 
 h1, p {
     color: blue;
 }
+
+/*Backgrounds*/
+body {
+    background-image: url("https://theaisurf.com/random-image-generator-a-comprehensive-guide/");    
+}
+
+/*Margins - Used to create space around elements
+Position of elements*/
+p {
+    margin-left: 50% /*In the middle*/ ;
+    margin-top: 50px; 
+    margin-bottom: 50px;
+}
+
+/*Position*/
+h1 {
+    border-style: dashed double dotted solid; /*bottom right bottom left*/
+}
+
+/*Height and Width*/
+
+h1{
+    height: 60px;
+    width: 90px;
+    background-color: purple;
+}
+
