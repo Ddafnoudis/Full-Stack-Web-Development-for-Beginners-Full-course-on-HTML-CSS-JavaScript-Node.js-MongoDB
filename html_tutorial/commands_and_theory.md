@@ -90,3 +90,9 @@ To add a symbol the format is this:
 
 <!--Form-->
 Create buttons that can be clicked or write inside a frameword
+Goes with <action="">. <action> sends the answer of the user,
+in a page
+Also <form> can get the <method> attibute.
+<method> takes either the "POST" or "GET".
+<method="GET"> method: All the details that you give in js are showned in the url bar
+<method="POST"> method: ll the details that you give in js are NOT showned in the url bar

@@ -224,8 +224,10 @@ closes with the </html>-->
     </form>
 </html>
 
+<!--Create an interactive button and send the answer to the site that
+you want, using the action attribute after the form tag-->
 <html>
-    <form>
+    <form action="form.html">
         <label for="username1">Dimitrios</label>
         <br>
         <input type="radio" name="username1" id="username1" value="Dimitrios">
@@ -239,4 +241,20 @@ closes with the </html>-->
     </form>
 </html>
 
-<!--1:21:00-->
+
+<!--How to submit the data
+get, and post-->
+<html>
+    <form action="form.html" method="get">
+        <label for="username1">Dimitrios</label>
+        <br>
+        <input type="radio" name="username1" id="username1" value="Dimitrios">
+        <br>
+        <label for="username2">Eva</label>
+        <br>
+        <input type="radio" name="username2" id="username2" value="Eva">
+        <br>
+        <!--Submit button-->
+        <input type="submit" value="submit">
+    </form>
+</html>
