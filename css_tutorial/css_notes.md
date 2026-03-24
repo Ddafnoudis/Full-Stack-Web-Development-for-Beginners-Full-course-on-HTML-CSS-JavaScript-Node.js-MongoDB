@@ -58,3 +58,11 @@ h1, p{
     color: blue;
 }
 
+## Display and visibility
+* display: none --> Removes the element if remains "none"
+visibility: hidden: The element is not visible but takes space
+because is still there
+
+## Combinators
+Shows the relationship between different selectors
+">", "+"

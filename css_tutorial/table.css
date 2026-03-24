@@ -1,0 +1,30 @@
+/*Set the parameters for the table*/
+table, th, td {
+    border: 1px solid;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/*Make only a row sorted in width that the others*/
+
+th  {
+   height: 50px ; 
+}
+
+/*Set the rest of the data*/
+
+td{
+    text-align: center;
+}
+
+th, td{
+    text-align: center;
+    padding: 50%; /* Padding = Space betwee the elements*/
+}
+
+/*In table make the frameword to take color
+when you have your mouse on */
+
+tr:hover {
+    background-color: mediumslateblue;
+}
